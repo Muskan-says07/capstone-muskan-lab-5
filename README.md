@@ -11,7 +11,7 @@ A responsive, single-page online learning platform built with pure **HTML5** and
 
 ## Project Structure
 ```text
-capstone--arushi-lab-5/
+capstone--muskan-lab-5/
 ├── index.html
 ├── style.css
 ├── README.md
